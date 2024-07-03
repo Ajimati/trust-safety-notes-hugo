@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Trust & Safety Training"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Training notes for reviewers dealing with reused profile photos."
